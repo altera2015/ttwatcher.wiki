@@ -19,9 +19,14 @@ smashrun account and allow TTWatcher access to your
 account. Click on "OK" in the settings dialog to close and save
 the new settings.
 
+
+![](https://raw.githubusercontent.com/altera2015/ttwatcher/master/screenshot2.jpg)
+
 On the main window you'll see a tree with all of your workouts. 
 Click on one and you should see a map with a red line showing
 the path you ran.
+
+![](https://raw.githubusercontent.com/altera2015/ttwatcher/master/screenshot1.jpg)
 
 In the toolbar you see a cloud with a arrow pointing up, press
 that to export the workout to Smashrun. Once exported a
